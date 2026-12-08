@@ -46,9 +46,9 @@
   },
   "dependencies": {
     "cliplink-schema": "^0.1.2",
-    "@inquirer/prompts": "^8.8.0",
-    "node-html-parser": "^9.0.7",
-    "sharp": "^0.35.5",
+    "@inquirer/prompts": "^8.8.1",
+    "node-html-parser": "^9.0.10",
+    "sharp": "^0.35.6",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
